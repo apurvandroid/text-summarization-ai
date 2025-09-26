@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Summarizer</string>
+    <string name="summary_will_appear_here">Summary will appear here</string>
+    <string name="summarize">Summarize</string>
+    <string name="paste_or_type_your_text_here">Paste or type your text here</string>
+</resources>
